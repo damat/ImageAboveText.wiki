@@ -9,4 +9,4 @@ Place any image above the text: your digital signature, watermark or just a stic
 2. Open the Add-ons menu;
 3. Select Image Above Text > Place selected image above text.
 
-To report bug or create a feature request please [click here](https://github.com/the21/ImageAboveText/issues).
+To report bug or create a feature request please [click here](https://github.com/damat/ImageAboveText/issues).
